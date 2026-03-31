@@ -43,7 +43,7 @@ let proxyIPPool = [];
 let socks5Data;
 let alpn = '';
 let 网络备案 = `<a href='https://t.me/CMLiussss'>萌ICP备-20240707号</a>`;//写你自己的维护者广告
-let 额外ID = '0';
+let 额外ID = '123';
 let 加密方式 = 'auto';
 let 网站图标, 网站头像, 网站背景, xhttp = '';
 async function 整理优选列表(api) {
